@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.flowspeech/mcp-flowspeech-server",
+  "title": "FlowSpeech MCP Server",
+  "description": "Text-to-speech MCP server with inline emotion cues, pauses, multi-speaker dialogue & WAV export.",
+  "repository": {
+    "url": "https://github.com/waeckerlinfederowicz66-sketch/mcp-flowspeech-server",
+    "source": "github"
+  },
+  "version": "0.3.1",
+  "websiteUrl": "https://flowspeech.io",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "mcp-flowspeech-server",
+      "version": "0.3.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FLOWSPEECH_API_KEY",
+          "description": "Developer API key from https://flowspeech.io/settings/apikeys (requires active Basic, Pro, or Scale plan).",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "FLOWSPEECH_OUTPUT_DIR",
+          "description": "Default directory for generated WAV files (defaults to ~/.flowspeech-mcp/audio).",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "FLOWSPEECH_TIMEOUT_MS",
+          "description": "Total operation deadline in milliseconds (default 120000, max 7200000).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

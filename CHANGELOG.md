@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Add `mcpName` (`io.flowspeech/mcp-flowspeech-server`) and `server.json` manifest for Official MCP Registry (`registry.modelcontextprotocol.io`) publication.
+
 ## 0.3.0
 
 - Allow one-call generation with an automatic UUID that reuses the same job for unchanged speech after a timeout or restart. Use a fresh explicit UUID to generate a new recording of the same speech.

@@ -1,6 +1,7 @@
 {
   "name": "mcp-flowspeech-server",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "mcpName": "io.flowspeech/mcp-flowspeech-server",
   "description": "MCP server for FlowSpeech text-to-speech — inline emotion cues, timed pauses, and multi-speaker dialogue for Claude Code, Cursor, and MCP clients",
   "keywords": [
     "mcp",
